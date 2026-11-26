@@ -1,0 +1,39 @@
+services:
+  postgres:
+    build:
+      context: ./docker
+      dockerfile: Dockerfile.pgvector
+    image: maintidoc-pgvector:pg15
+    container_name: maintidoc-pgvector
+    restart: unless-stopped
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-maintidoc}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-maintidoc_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-maintidoc_rag}
+    volumes:
+      - pgvector_data:/var/lib/postgresql/data
+      - ./docker/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-maintidoc} -d ${POSTGRES_DB:-maintidoc_rag}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: maintidoc-ollama
+    profiles: ["ollama"]
+    restart: unless-stopped
+    ports:
+      - "${OLLAMA_PORT:-11434}:11434"
+    environment:
+      OLLAMA_MAX_LOADED_MODELS: "1"
+      OLLAMA_NUM_PARALLEL: "1"
+    volumes:
+      - ollama_data:/root/.ollama
+
+volumes:
+  pgvector_data:
+  ollama_data:

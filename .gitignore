@@ -1,0 +1,18 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+data/extracted/
+data/uploads/
+*.egg-info/
+dist/
+build/
+
+# Documents d'énoncé / cadrage locaux (non poussés sur le dépôt distant)
+Activite_RAG_Multimodal_Agentique (1).pdf
+Feuille de route*.pdf
+Projet IA*.pdf
+Capture d*2026*.png
+infos1.md

@@ -1,0 +1,50 @@
+[project]
+name = "maintidoc-rag-part1"
+version = "0.1.0"
+description = "MaintiDoc Partie I : Assistant RAG multimodal agentique (LlamaIndex + BGE-M3 + CLIP + PGVector + LangChain/LangGraph + Ollama Qwen 2.5 + Streamlit)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "llama-index-core>=0.12.0",
+    "llama-index-embeddings-huggingface>=0.5.0",
+    "llama-index-vector-stores-postgres>=0.4.0",
+    "pymupdf>=1.25.0",
+    "pdfplumber>=0.11.0",
+    "pillow>=11.0.0",
+    "torch>=2.5.0",
+    "torchvision>=0.20.0",
+    "open-clip-torch>=2.30.0",
+    "sentence-transformers>=3.3.0",
+    "psycopg2-binary>=2.9.10",
+    "pgvector>=0.3.6",
+    "sqlalchemy>=2.0.36",
+    "asyncpg>=0.30.0",
+    "langchain>=0.3.15",
+    "langchain-core>=0.3.30",
+    "langchain-ollama>=0.2.3",
+    "langgraph>=0.3.0",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.7.0",
+    "python-dotenv>=1.0.0",
+    "streamlit>=1.42.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "playwright>=1.50.0",
+]
+
+[project.scripts]
+maintidoc-rag = "maintidoc_rag.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/maintidoc_rag"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

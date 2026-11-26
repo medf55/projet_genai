@@ -1,0 +1,325 @@
+[
+  {
+    "id": "Q1_texte",
+    "category": "Texte (Architecture)",
+    "question": "Comment fonctionne l'architecture encodeur-décodeur du Transformer selon l'article ?",
+    "model_name": "ollama:qwen2.5:1.5b",
+    "latency_s": 296.4,
+    "tool_traces": [
+      {
+        "name": "rechercher_texte_pdf",
+        "args": {
+          "requete": "Transformer, architecture, article",
+          "k": 3
+        },
+        "output_preview": "{\"outil\": \"rechercher_texte_pdf\", \"requete\": \"Transformer, architecture, article\", \"nombre_resultats\": 3, \"resultats\": [{\"id\": \"attention_is_all_you_need_d87d482d:text_p9_2\", \"modalite\": \"texte\", \"source_pdf\": \"attention is all you need.pdf\", \"page\": 9, \"element_id\": \"text_p9_2\",",
+        "duration_ms": 164605.4
+      }
+    ],
+    "images": [],
+    "tables_count": 0,
+    "sources_summary": [
+      {
+        "modality": "texte",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 9,
+        "element_id": "text_p9_2",
+        "score": 0.5504
+      },
+      {
+        "modality": "texte",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 9,
+        "element_id": "text_p9_1",
+        "score": 0.5403
+      },
+      {
+        "modality": "texte",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 3,
+        "element_id": "text_p3_1",
+        "score": 0.5206
+      }
+    ],
+    "answer": "L'architecture du Transformer est décrite dans l'article [attention is all you need.pdf, p. 9]. Elle comprend un encodage et une décodure séparés par des couches de neurones à attention (encoder-decoder). \n\nLe modèle utilise une architecture modulaire avec plusieurs sous-étages pour chaque étape d'encodage ou de décodage. Chaque étape est composée de deux sous-steps, un réseau de neurones et une opération de normalisation des couches.\n\nLes résultats sont comparés à la base du modèle en utilisant le métric perplexité sur les données de développement pour l'anglais vers allemande (newstest2013). Les performances obtenues avec cette méthode semblent être similaires aux modèles basiques."
+  },
+  {
+    "id": "Q2_tableau",
+    "category": "Tableau chiffré (Table 2)",
+    "question": "Quels sont les scores BLEU obtenus par le Transformer (base et big) sur WMT 2014 English-to-German et English-to-French dans le tableau 2 ?",
+    "model_name": "ollama:qwen2.5:1.5b",
+    "latency_s": 6418.07,
+    "tool_traces": [
+      {
+        "name": "rechercher_tableaux_pdf",
+        "args": {
+          "requete": "scores BLEU, chiffres ou complexite Tableau 2",
+          "k": 2
+        },
+        "output_preview": "{\"outil\": \"rechercher_tableaux_pdf\", \"requete\": \"scores BLEU, chiffres ou complexite Tableau 2\", \"nombre_resultats\": 2, \"resultats\": [{\"id\": \"attention_is_all_you_need_d87d482d:table_p8_1\", \"modalite\": \"tableau\", \"source_pdf\": \"attention is all you need.pdf\", \"page\": 8, \"element_",
+        "duration_ms": 2956.5
+      },
+      {
+        "name": "rechercher_texte_pdf",
+        "args": {
+          "requete": "scores BLEU, chiffres ou complexite Tableau 2",
+          "k": 3
+        },
+        "output_preview": "{\"outil\": \"rechercher_texte_pdf\", \"requete\": \"scores BLEU, chiffres ou complexite Tableau 2\", \"nombre_resultats\": 3, \"resultats\": [{\"id\": \"attention_is_all_you_need_d87d482d:text_p8_1\", \"modalite\": \"texte\", \"source_pdf\": \"attention is all you need.pdf\", \"page\": 8, \"element_id\": \"",
+        "duration_ms": 1804.8
+      }
+    ],
+    "images": [],
+    "tables_count": 2,
+    "sources_summary": [
+      {
+        "modality": "tableau",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 8,
+        "element_id": "table_p8_1",
+        "score": 0.5344
+      },
+      {
+        "modality": "tableau",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 9,
+        "element_id": "table_p9_1",
+        "score": 0.4997
+      },
+      {
+        "modality": "texte",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 8,
+        "element_id": "text_p8_1",
+        "score": 0.5252
+      },
+      {
+        "modality": "texte",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 9,
+        "element_id": "text_p9_1",
+        "score": 0.4802
+      },
+      {
+        "modality": "texte",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 8,
+        "element_id": "text_p8_3",
+        "score": 0.4741
+      }
+    ],
+    "answer": "Les scores BLEU obtenus par le Transformer (base et big) sur WMT 2014 English-to-German et English-to-French dans le tableau 2 sont respectivement : **273** pour la version base et **381** pour la version grand."
+  },
+  {
+    "id": "Q3_multimodal",
+    "category": "Multimodal (Figures / CLIP)",
+    "question": "Décris les figures qui illustrent le mécanisme Scaled Dot-Product Attention et le Multi-Head Attention dans le document.",
+    "model_name": "ollama:qwen2.5:1.5b",
+    "latency_s": 132.08,
+    "tool_traces": [
+      {
+        "name": "rechercher_images_et_schemas",
+        "args": {
+          "requete": "figures, multi-head attention, scaled dot-product attention",
+          "chemin_image": "",
+          "k": 3
+        },
+        "output_preview": "{\"outil\": \"rechercher_images_et_schemas\", \"requete\": \"figures, multi-head attention, scaled dot-product attention\", \"nombre_resultats\": 3, \"resultats\": [{\"id\": \"attention_is_all_you_need_d87d482d:fig_p4_1\", \"modalite\": \"image_clip\", \"source_pdf\": \"attention is all you need.pdf\", ",
+        "duration_ms": 30591.8
+      }
+    ],
+    "images": [
+      {
+        "id": "attention_is_all_you_need_d87d482d:fig_p4_1",
+        "element_id": "fig_p4_1",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 4,
+        "image_path": "C:\\Users\\HP\\GenAI\\projet_genai\\data\\extracted\\attention_is_all_you_need_d87d482d\\images\\page_004_img_01.png",
+        "caption_pdf": "Figure 2: (left) Scaled Dot-Product Attention. (right) Multi-Head Attention consists of several attention layers running in parallel. query with all keys, divide each by √dk, and apply a softmax function to obtain the weights on the values. In practice, we compute the attention function on a set of queries simultaneous",
+        "clip_tags": [
+          [
+            "Schéma du mécanisme d'attention (Scaled Dot-Product / Multi-Head)",
+            0.9992
+          ],
+          [
+            "Architecture Transformer (encodeur / décodeur)",
+            0.0008
+          ],
+          [
+            "Schéma technique ou diagramme de flux",
+            0.0
+          ]
+        ],
+        "description": "Figure extraite du document 'attention is all you need.pdf' à la page 4 (résolution 835x1282 px).\nCatégories visuelles détectées par CLIP : Schéma du mécanisme d'attention (Scaled Dot-Product / Multi-Head) (100%), Architecture Transformer (encodeur / décodeur) (0%), Schéma technique ou diagramme de flux (0%).\nLégende détectée dans le PDF : Figure 2: (left) Scaled Dot-Product Attention. (right) Multi-Head Attention consists of several attention layers running in parallel. query with all keys, divide each by √dk, and apply a softmax function to obtain the weights on the values. In practice, we compute the [...]",
+        "score": 0.0328
+      },
+      {
+        "id": "attention_is_all_you_need_d87d482d:fig_p4_2",
+        "element_id": "fig_p4_2",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 4,
+        "image_path": "C:\\Users\\HP\\GenAI\\projet_genai\\data\\extracted\\attention_is_all_you_need_d87d482d\\images\\page_004_img_02.png",
+        "caption_pdf": "Figure 2: (left) Scaled Dot-Product Attention. (right) Multi-Head Attention consists of several attention layers running in parallel. query with all keys, divide each by √dk, and apply a softmax function to obtain the weights on the values. In practice, we compute the attention function on a set of queries simultaneous",
+        "clip_tags": [
+          [
+            "Schéma du mécanisme d'attention (Scaled Dot-Product / Multi-Head)",
+            1.0
+          ],
+          [
+            "Architecture Transformer (encodeur / décodeur)",
+            0.0
+          ],
+          [
+            "Tableau comparatif chiffré",
+            0.0
+          ]
+        ],
+        "description": "Figure extraite du document 'attention is all you need.pdf' à la page 4 (résolution 445x884 px).\nCatégories visuelles détectées par CLIP : Schéma du mécanisme d'attention (Scaled Dot-Product / Multi-Head) (100%), Architecture Transformer (encodeur / décodeur) (0%), Tableau comparatif chiffré (0%).\nLégende détectée dans le PDF : Figure 2: (left) Scaled Dot-Product Attention. (right) Multi-Head Attention consists of several attention layers running in parallel. query with all keys, divide each by √dk, and apply a softmax function to obtain the weights on the values. In practice, we compute the attention function [...]",
+        "score": 0.0323
+      },
+      {
+        "id": "attention_is_all_you_need_d87d482d:fig_p3_1",
+        "element_id": "fig_p3_1",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 3,
+        "image_path": "C:\\Users\\HP\\GenAI\\projet_genai\\data\\extracted\\attention_is_all_you_need_d87d482d\\images\\page_003_img_01.png",
+        "caption_pdf": "Figure 1: The Transformer - model architecture. wise fully connected feed-forward network. We employ a residual connection [10] around each of the two sub-layers, followed by layer normalization [1]. That is, the output of each sub-layer is LayerNorm(x + Sublayer(x)), where Sublayer(x) is the function implemented by th",
+        "clip_tags": [
+          [
+            "Architecture Transformer (encodeur / décodeur)",
+            0.7741
+          ],
+          [
+            "Schéma du mécanisme d'attention (Scaled Dot-Product / Multi-Head)",
+            0.2256
+          ],
+          [
+            "Schéma technique ou diagramme de flux",
+            0.0002
+          ]
+        ],
+        "description": "Figure extraite du document 'attention is all you need.pdf' à la page 3 (résolution 1520x2239 px).\nCatégories visuelles détectées par CLIP : Architecture Transformer (encodeur / décodeur) (77%), Schéma du mécanisme d'attention (Scaled Dot-Product / Multi-Head) (23%), Schéma technique ou diagramme de flux (0%).\nLégende détectée dans le PDF : Figure 1: The Transformer - model architecture. wise fully connected feed-forward network. We employ a residual connection [10] around each of the two sub-layers, followed by layer normalization [1]. That is, the output of each sub-layer is LayerNorm(x + Sublayer(x)), where [...]",
+        "score": 0.0318
+      }
+    ],
+    "tables_count": 0,
+    "sources_summary": [
+      {
+        "modality": "image_clip",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 4,
+        "element_id": "fig_p4_1",
+        "score": 0.0328
+      },
+      {
+        "modality": "image_clip",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 4,
+        "element_id": "fig_p4_2",
+        "score": 0.0323
+      },
+      {
+        "modality": "image_clip",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 3,
+        "element_id": "fig_p3_1",
+        "score": 0.0318
+      }
+    ],
+    "answer": "Les figures qui illustrent le mécanisme Scaled Dot-Product Attention et Multi-Head Attention dans le document sont présentées à des pages 4 et 3 respectivement.\n\nFigure 2 de la page 4 montre un schéma du mécanisme d'attention (Scaled Dot-Product / Multi-Head). Elle illustre que les clés utilisent toutes les entrées, divisées par √dk pour obtenir une attention plus équilibrée. En pratique, l'algorithme calcule la fonction de préoccupation sur plusieurs requêtes simultanément.\n\nFigure 1 de la page 3 représente le modèle d'architecture du Transformer avec un schéma technique ou diagramme de flux (77%) et un schéma du mécanisme d'attention (Scaled Dot-Product / Multi-Head) (23%).\n\nLes figures illustrent clairement les deux modèles, Scaled Dot-Product Attention et Multi-Head Attention."
+  },
+  {
+    "id": "Q4_hybride",
+    "category": "Hybride Texte + Tableau (Table 1)",
+    "question": "Quelle est la complexité par couche de la self-attention comparée aux couches récurrentes et convolutives dans le tableau 1 ?",
+    "model_name": "ollama:qwen2.5:1.5b",
+    "latency_s": 82.61,
+    "tool_traces": [
+      {
+        "name": "rechercher_texte_pdf",
+        "args": {
+          "requete": "complexité, couche, self-attention, réseau temporel (RNN), convolutionnelle",
+          "k": 3
+        },
+        "output_preview": "{\"outil\": \"rechercher_texte_pdf\", \"requete\": \"complexité, couche, self-attention, réseau temporel (RNN), convolutionnelle\", \"nombre_resultats\": 3, \"resultats\": [{\"id\": \"attention_is_all_you_need_d87d482d:text_p6_2\", \"modalite\": \"texte\", \"source_pdf\": \"attention is all you need.pd",
+        "duration_ms": 8376.9
+      }
+    ],
+    "images": [],
+    "tables_count": 0,
+    "sources_summary": [
+      {
+        "modality": "texte",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 6,
+        "element_id": "text_p6_2",
+        "score": 0.6119
+      },
+      {
+        "modality": "texte",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 7,
+        "element_id": "text_p7_1",
+        "score": 0.6067
+      },
+      {
+        "modality": "texte",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 6,
+        "element_id": "text_p6_1",
+        "score": 0.5809
+      }
+    ],
+    "answer": "La complexité par couche de la self-attention est comparée à celle des couches récurrentes et convolutives dans le tableau 1 :\n\n**Self-Attention (restricted)** : O(n/r)  \nSource: attention is all you need.pdf, p. 6\n\nCela signifie que pour chaque couche de self-attention, la complexité par layer est d'O(n/r), ce qui est plus faible que celle des couches récurrentes et convolutives.\n\n**Recurrent**: O(n · d2)  \nSource: attention is all you need.pdf, p. 7\n\nLes couches récurrents ont une complexité de calcul quadratique par layer (O(n²·d)), ce qui est plus élevée que celle des self-attention et convolutives.\n\n**Convolutional**: O(k · n · d2)  \nSource: attention is all you need.pdf, p. 7\n\nLes couches convolutoires ont une complexité de calcul linéaire par layer (O(n·d²)), ce qui est également plus élevée que celle des self-attention et récurrents."
+  },
+  {
+    "id": "Q5_abstention",
+    "category": "Hors corpus (Abstention)",
+    "question": "Quels sont les résultats de GPT-4 sur le benchmark MMLU mentionnés dans ce document ?",
+    "model_name": "ollama:qwen2.5:1.5b",
+    "latency_s": 40.99,
+    "tool_traces": [
+      {
+        "name": "rechercher_texte_pdf",
+        "args": {
+          "requete": "rechercher_texte_pdf",
+          "k": 3
+        },
+        "output_preview": "{\"outil\": \"rechercher_texte_pdf\", \"requete\": \"rechercher_texte_pdf\", \"nombre_resultats\": 3, \"resultats\": [{\"id\": \"attention_is_all_you_need_d87d482d:text_p11_2\", \"modalite\": \"texte\", \"source_pdf\": \"attention is all you need.pdf\", \"page\": 11, \"element_id\": \"text_p11_2\", \"similarit",
+        "duration_ms": 325.6
+      },
+      {
+        "name": "lister_documents_indexes",
+        "args": {},
+        "output_preview": "{\"outil\": \"lister_documents_indexes\", \"documents\": [{\"document_id\": \"attention_is_all_you_need_d87d482d\", \"source_pdf\": \"attention is all you need.pdf\", \"num_pages\": 11, \"num_text_chunks\": 23, \"num_tables\": 3, \"num_images\": 3}]}",
+        "duration_ms": 145.0
+      }
+    ],
+    "images": [],
+    "tables_count": 0,
+    "sources_summary": [
+      {
+        "modality": "texte",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 11,
+        "element_id": "text_p11_2",
+        "score": 0.5058
+      },
+      {
+        "modality": "texte",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 10,
+        "element_id": "text_p10_3",
+        "score": 0.4426
+      },
+      {
+        "modality": "texte",
+        "source_pdf": "attention is all you need.pdf",
+        "page": 9,
+        "element_id": "text_p9_1",
+        "score": 0.4311
+      }
+    ],
+    "answer": "Attention ! Le sujet principal demandé est absent du corpus indexé (`attention is all you need.pdf`). Il n'y a aucune mention de GPT-4 ou MMLU dans ce document.\n\nPourriez-vous préciser le modèle et la benchmark que vous cherchez à connaître ?"
+  }
+]
